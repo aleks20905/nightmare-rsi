@@ -1,0 +1,143 @@
+<svg viewBox="0 0 2250 360" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="1125" y="28" font-size="15" font-weight="600" fill="#8b949e" text-anchor="middle">Per task: every arm vs baseline (opencode/hy4-flash-free)</text>
+<rect x="130" y="44" width="12" height="12" rx="2" fill="#8b949e"/><text x="147" y="54" font-size="12" fill="#8b949e">baseline</text>
+<rect x="229.6" y="44" width="12" height="12" rx="2" fill="#2da44e"/><text x="246.6" y="54" font-size="12" fill="#8b949e">dream</text>
+<line x1="60" y1="270" x2="2230" y2="270" stroke="#8b949e" stroke-opacity="0.55"/>
+<text x="230" y="290" font-size="13" fill="#8b949e" text-anchor="middle">csv-sum</text>
+<rect x="110" y="80" width="34" height="190" rx="2" fill="#8b949e"/>
+<text x="127" y="75" font-size="10" fill="#8b949e" text-anchor="middle">71</text>
+<rect x="152" y="99.5327102803738" width="34" height="170.4672897196262" rx="2" fill="#2da44e"/>
+<text x="169" y="94.5327102803738" font-size="10" fill="#2da44e" text-anchor="middle">64</text>
+<text x="160" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="170" y="80" width="34" height="190" rx="2" fill="#8b949e"/>
+<text x="187" y="75" font-size="10" fill="#8b949e" text-anchor="middle">1.38</text>
+<rect x="212" y="146.2262031216625" width="34" height="123.77379687833749" rx="2" fill="#2da44e"/>
+<text x="229" y="141.2262031216625" font-size="10" fill="#2da44e" text-anchor="middle">0.90</text>
+<text x="220" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="230" y="80" width="34" height="190" rx="2" fill="#8b949e"/>
+<text x="247" y="75" font-size="10" fill="#8b949e" text-anchor="middle">214k</text>
+<rect x="272" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="289" y="75" font-size="10" fill="#2da44e" text-anchor="middle">3654k</text>
+<text x="280" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="290" y="80" width="34" height="190" rx="2" fill="#8b949e"/>
+<text x="307" y="75" font-size="10" fill="#8b949e" text-anchor="middle">135s</text>
+<rect x="332" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="349" y="75" font-size="10" fill="#2da44e" text-anchor="middle">625s</text>
+<text x="340" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="490" y="290" font-size="13" fill="#8b949e" text-anchor="middle">deep-get</text>
+<rect x="370" y="237.14953271028037" width="34" height="32.85046728971963" rx="2" fill="#8b949e"/>
+<text x="387" y="232.14953271028037" font-size="10" fill="#8b949e" text-anchor="middle">12</text>
+<rect x="412" y="246.02803738317758" width="34" height="23.97196261682243" rx="2" fill="#2da44e"/>
+<text x="429" y="241.02803738317758" font-size="10" fill="#2da44e" text-anchor="middle">9</text>
+<text x="420" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="430" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="447" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<rect x="472" y="267" width="34" height="3" rx="2" fill="#2da44e"/>
+<text x="489" y="262" font-size="10" fill="#2da44e" text-anchor="middle"></text>
+<text x="480" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="490" y="179.52358395751753" width="34" height="90.47641604248246" rx="2" fill="#8b949e"/>
+<text x="507" y="174.52358395751753" font-size="10" fill="#8b949e" text-anchor="middle">102k</text>
+<rect x="532" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="549" y="75" font-size="10" fill="#2da44e" text-anchor="middle">1434k</text>
+<text x="540" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="550" y="231.55301186661364" width="34" height="38.44698813338637" rx="2" fill="#8b949e"/>
+<text x="567" y="226.55301186661364" font-size="10" fill="#8b949e" text-anchor="middle">27s</text>
+<rect x="592" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="609" y="75" font-size="10" fill="#2da44e" text-anchor="middle">256s</text>
+<text x="600" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="750" y="290" font-size="13" fill="#8b949e" text-anchor="middle">slugify</text>
+<rect x="630" y="236.26168224299067" width="34" height="33.73831775700934" rx="2" fill="#8b949e"/>
+<text x="647" y="231.26168224299067" font-size="10" fill="#8b949e" text-anchor="middle">13</text>
+<rect x="672" y="246.02803738317758" width="34" height="23.97196261682243" rx="2" fill="#2da44e"/>
+<text x="689" y="241.02803738317758" font-size="10" fill="#2da44e" text-anchor="middle">9</text>
+<text x="680" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="690" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="707" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<rect x="732" y="267" width="34" height="3" rx="2" fill="#2da44e"/>
+<text x="749" y="262" font-size="10" fill="#2da44e" text-anchor="middle"></text>
+<text x="740" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="750" y="189.53885420188823" width="34" height="80.46114579811179" rx="2" fill="#8b949e"/>
+<text x="767" y="184.53885420188823" font-size="10" fill="#8b949e" text-anchor="middle">91k</text>
+<rect x="792" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="809" y="75" font-size="10" fill="#2da44e" text-anchor="middle">907k</text>
+<text x="800" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="810" y="228.54915021408328" width="34" height="41.4508497859167" rx="2" fill="#8b949e"/>
+<text x="827" y="223.54915021408328" font-size="10" fill="#8b949e" text-anchor="middle">29s</text>
+<rect x="852" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="869" y="75" font-size="10" fill="#2da44e" text-anchor="middle">158s</text>
+<text x="860" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="1010" y="290" font-size="13" fill="#8b949e" text-anchor="middle">token-bucket</text>
+<rect x="890" y="212.28971962616822" width="34" height="57.71028037383178" rx="2" fill="#8b949e"/>
+<text x="907" y="207.28971962616822" font-size="10" fill="#8b949e" text-anchor="middle">22</text>
+<rect x="932" y="227.38317757009344" width="34" height="42.61682242990655" rx="2" fill="#2da44e"/>
+<text x="949" y="222.38317757009344" font-size="10" fill="#2da44e" text-anchor="middle">16</text>
+<text x="940" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="950" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="967" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<rect x="992" y="267" width="34" height="3" rx="2" fill="#2da44e"/>
+<text x="1009" y="262" font-size="10" fill="#2da44e" text-anchor="middle"></text>
+<text x="1000" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="1010" y="164.08042744218733" width="34" height="105.91957255781267" rx="2" fill="#8b949e"/>
+<text x="1027" y="159.08042744218733" font-size="10" fill="#8b949e" text-anchor="middle">119k</text>
+<rect x="1052" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="1069" y="75" font-size="10" fill="#2da44e" text-anchor="middle">1343k</text>
+<text x="1060" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="1070" y="198.08992733768335" width="34" height="71.91007266231665" rx="2" fill="#8b949e"/>
+<text x="1087" y="193.08992733768335" font-size="10" fill="#8b949e" text-anchor="middle">51s</text>
+<rect x="1112" y="80" width="34" height="190" rx="2" fill="#2da44e"/>
+<text x="1129" y="75" font-size="10" fill="#2da44e" text-anchor="middle">255s</text>
+<text x="1120" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="1270" y="290" font-size="13" fill="#8b949e" text-anchor="middle">iso-week</text>
+<rect x="1150" y="184.7663551401869" width="34" height="85.2336448598131" rx="2" fill="#8b949e"/>
+<text x="1167" y="179.7663551401869" font-size="10" fill="#8b949e" text-anchor="middle">32</text>
+<text x="1200" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="1210" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="1227" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<text x="1260" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="1270" y="165.083168295233" width="34" height="104.91683170476698" rx="2" fill="#8b949e"/>
+<text x="1287" y="160.083168295233" font-size="10" fill="#8b949e" text-anchor="middle">118k</text>
+<text x="1320" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="1330" y="222.9845657432137" width="34" height="47.0154342567863" rx="2" fill="#8b949e"/>
+<text x="1347" y="217.9845657432137" font-size="10" fill="#8b949e" text-anchor="middle">33s</text>
+<text x="1380" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="1530" y="290" font-size="13" fill="#8b949e" text-anchor="middle">lru-evict</text>
+<rect x="1410" y="185.65420560747663" width="34" height="84.34579439252337" rx="2" fill="#8b949e"/>
+<text x="1427" y="180.65420560747663" font-size="10" fill="#8b949e" text-anchor="middle">32</text>
+<text x="1460" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="1470" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="1487" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<text x="1520" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="1530" y="171.40336662142727" width="34" height="98.59663337857273" rx="2" fill="#8b949e"/>
+<text x="1547" y="166.40336662142727" font-size="10" fill="#8b949e" text-anchor="middle">111k</text>
+<text x="1580" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="1590" y="233.12277485552775" width="34" height="36.87722514447225" rx="2" fill="#8b949e"/>
+<text x="1607" y="228.12277485552775" font-size="10" fill="#8b949e" text-anchor="middle">26s</text>
+<text x="1640" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="1790" y="290" font-size="13" fill="#8b949e" text-anchor="middle">month-clamp</text>
+<rect x="1670" y="186.54205607476635" width="34" height="83.45794392523365" rx="2" fill="#8b949e"/>
+<text x="1687" y="181.54205607476635" font-size="10" fill="#8b949e" text-anchor="middle">31</text>
+<text x="1720" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="1730" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="1747" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<text x="1780" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="1790" y="156.14968579134924" width="34" height="113.85031420865076" rx="2" fill="#8b949e"/>
+<text x="1807" y="151.14968579134924" font-size="10" fill="#8b949e" text-anchor="middle">128k</text>
+<text x="1840" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="1850" y="210.06594210238939" width="34" height="59.934057897610614" rx="2" fill="#8b949e"/>
+<text x="1867" y="205.06594210238939" font-size="10" fill="#8b949e" text-anchor="middle">43s</text>
+<text x="1900" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="2050" y="290" font-size="13" fill="#8b949e" text-anchor="middle">scan-remove</text>
+<rect x="1930" y="207.85046728971963" width="34" height="62.14953271028037" rx="2" fill="#8b949e"/>
+<text x="1947" y="202.85046728971963" font-size="10" fill="#8b949e" text-anchor="middle">23</text>
+<text x="1980" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">source LOC</text>
+<rect x="1990" y="267" width="34" height="3" rx="2" fill="#8b949e"/>
+<text x="2007" y="262" font-size="10" fill="#8b949e" text-anchor="middle"></text>
+<text x="2040" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">perf (ms)</text>
+<rect x="2050" y="169.081401309813" width="34" height="100.918598690187" rx="2" fill="#8b949e"/>
+<text x="2067" y="164.081401309813" font-size="10" fill="#8b949e" text-anchor="middle">114k</text>
+<text x="2100" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">tokens</text>
+<rect x="2110" y="218.5719544705484" width="34" height="51.42804552945159" rx="2" fill="#8b949e"/>
+<text x="2127" y="213.5719544705484" font-size="10" fill="#8b949e" text-anchor="middle">37s</text>
+<text x="2160" y="286" font-size="10" fill="#8b949e" opacity="0.8" text-anchor="middle">time (s)</text>
+<text x="20" y="350" font-size="11" fill="#8b949e" opacity="0.8">Gray bars are the no-plugin baseline (scale = baseline max per metric). 1 run(s) per cell.</text>
+</svg>

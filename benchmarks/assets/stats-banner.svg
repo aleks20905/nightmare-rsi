@@ -1,0 +1,15 @@
+<svg viewBox="0 0 900 190" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="900" height="190" rx="12" fill="#0d1117"/>
+<text x="450" y="38" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="middle">Nightmare RSI — measured, not claimed</text>
+<text x="450" y="60" font-size="12" fill="#8b949e" text-anchor="middle">recorded evidence · fix3+base3 campaign (baseline mean of 3 vs dream) · dream-built search-engine reference</text>
+<text x="90" y="118" font-size="52" font-weight="700" fill="#2da44e" text-anchor="middle">100%</text>
+<text x="90" y="144" font-size="15" fill="#8b949e" text-anchor="middle">tests + hidden probes</text>
+<text x="270" y="118" font-size="52" font-weight="700" fill="#2da44e" text-anchor="middle">-23%</text>
+<text x="270" y="144" font-size="15" fill="#8b949e" text-anchor="middle">source code</text>
+<text x="450" y="118" font-size="52" font-weight="700" fill="#2da44e" text-anchor="middle">+35%</text>
+<text x="450" y="144" font-size="15" fill="#8b949e" text-anchor="middle">runtime perf</text>
+<text x="630" y="118" font-size="52" font-weight="700" fill="#2da44e" text-anchor="middle">177ms</text>
+<text x="630" y="144" font-size="15" fill="#8b949e" text-anchor="middle">10k-doc search index</text>
+<text x="810" y="118" font-size="52" font-weight="700" fill="#2da44e" text-anchor="middle">0.3ms</text>
+<text x="810" y="144" font-size="15" fill="#8b949e" text-anchor="middle">query p95</text>
+</svg>

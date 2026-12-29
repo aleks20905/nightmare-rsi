@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A: correctness, simplicity, speed" },
+  "attempts": {
+    "r0_a0": { "proposal": "flat baseline", "mechanism": "flat-baseline", "gate": "pass", "gateDetail": "node --test green", "judge": 5.0, "combined": 5.0 },
+    "r1_a0": { "proposal": "flat leader", "mechanism": "flat-leader", "gate": "pass", "gateDetail": "node --test green", "judge": 7.0, "combined": 7.0 },
+    "r0_a1": { "proposal": "flat baseline child", "mechanism": "flat-baseline", "gate": "pass", "gateDetail": "node --test green", "judge": 9.0, "combined": 9.0, "parent": "r0_a0" }
+  },
+  "winner": "r0_a1",
+  "budget": { "spent": 3, "saved": 0 }
+}

@@ -1,0 +1,18 @@
+run csv-sum baseline #1 -> benchmarks/runs/full1/csv-sum__baseline__1
+  done: tests 0/8, loc 4, tokens 0, 900s
+run deep-get baseline #1 -> benchmarks/runs/full1/deep-get__baseline__1
+  done: tests 0/7, loc 4, tokens 0, 900s
+run slugify baseline #1 -> benchmarks/runs/full1/slugify__baseline__1
+  done: tests 0/7, loc 4, tokens 0, 900s
+run token-bucket baseline #1 -> benchmarks/runs/full1/token-bucket__baseline__1
+  done: tests 0/6, loc 8, tokens 0, 900s
+run csv-sum dream #1 -> benchmarks/runs/full1/csv-sum__dream__1
+  done: tests 0/8, loc 4, tokens 0, 3600s
+run deep-get dream #1 -> benchmarks/runs/full1/deep-get__dream__1
+  done: tests 0/7, loc 4, tokens 0, 3600s
+run slugify dream #1 -> benchmarks/runs/full1/slugify__dream__1
+  done: tests 0/7, loc 4, tokens 0, 3600s
+run token-bucket dream #1 -> benchmarks/runs/full1/token-bucket__dream__1
+  done: tests 0/6, loc 8, tokens 0, 3600s
+
+stamp: full1 (8 cells)

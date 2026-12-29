@@ -1,0 +1,11 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A: correctness, simplicity, speed" },
+  "attempts": {
+    "c0_a0": { "proposal": "tree-search engine", "gate": "pass", "gateDetail": "node --test green", "judge": 4.0, "combined": 4.0 },
+    "c1_a0": { "proposal": "grid replay arithmetic", "gate": "pass", "gateDetail": "node --test green", "judge": 6.0, "combined": 6.0 },
+    "c2_a0": { "proposal": "token budget ledger", "gate": "pass", "gateDetail": "node --test green", "judge": 5.0, "combined": 5.0 },
+    "c3_a0": { "proposal": "memory pool cache", "gate": "pass", "gateDetail": "node --test green", "judge": 3.0, "combined": 3.0 }
+  },
+  "winner": "c1_a0",
+  "budget": { "spent": 4, "saved": 0 }
+}

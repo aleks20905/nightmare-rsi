@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A: correctness, simplicity, speed" },
+  "attempts": {
+    "p_a0": { "proposal": "plain sweep a", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 4.0, "combined": 4.0 },
+    "p_b0": { "proposal": "plain sweep b", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 6.0, "combined": 6.0 },
+    "p_c0": { "proposal": "plain sweep c", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 5.0, "combined": 5.0 }
+  },
+  "winner": "p_b0",
+  "budget": { "spent": 3, "saved": 0 }
+}

@@ -1,0 +1,20 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A: correctness, simplicity, speed" },
+  "attempts": {
+    "b0_a0": { "proposal": "tree-search engine", "mechanism": "tree-search", "gate": "pass", "gateDetail": "node --test green", "judge": 6.0, "combined": 6.0 },
+    "b1_a0": { "proposal": "grid replay arithmetic", "mechanism": "grid-replay-arith", "gate": "pass", "gateDetail": "node --test green", "judge": 7.0, "combined": 7.0 },
+    "b2_a0": { "proposal": "csv-diff-harness sweep", "mechanism": "csv-diff-harness", "gate": "pass", "gateDetail": "node --test green", "judge": 9.0, "combined": 9.0 },
+    "b3_a0": { "proposal": "token budget ledger", "mechanism": "token-budget-ledger", "gate": "pass", "gateDetail": "node --test green", "judge": 4.5, "combined": 4.5 },
+    "b4_a0": { "proposal": "memory pool cache", "mechanism": "memory-pool-cache", "gate": "pass", "gateDetail": "node --test green", "judge": 4.2, "combined": 4.2 },
+    "b5_a0": { "proposal": "lazy git mirror", "mechanism": "lazy-git-mirror", "gate": "pass", "gateDetail": "node --test green", "judge": 4.1, "combined": 4.1 },
+    "b0_a1": { "proposal": "tree-search engine v2", "mechanism": "tree-search", "gate": "pass", "gateDetail": "node --test green", "judge": 8.3, "combined": 8.3, "parent": "b0_a0" },
+    "b0_a2": { "proposal": "tree-search engine v3", "mechanism": "tree-search", "gate": "pass", "gateDetail": "node --test green", "judge": 8.6, "combined": 8.6, "parent": "b0_a1" },
+    "b0_a3": { "proposal": "tree-search engine v4", "mechanism": "tree-search", "gate": "pass", "gateDetail": "node --test green", "judge": 9.1, "combined": 9.1, "parent": "b0_a2" },
+    "b1_a1": { "proposal": "grid replay arithmetic v2", "mechanism": "grid-replay-arith", "gate": "pass", "gateDetail": "node --test green", "judge": 8.0, "combined": 8.0, "parent": "b1_a0" },
+    "b1_a1x": { "proposal": "differential numbers harness", "mechanism": "csv-diff-harness", "gate": "pass", "gateDetail": "node --test green", "judge": 9.4, "combined": 9.4, "parent": "b1_a0" },
+    "b1_a2": { "proposal": "grid replay arithmetic v3", "mechanism": "grid-replay-arith", "gate": "pass", "gateDetail": "node --test green", "judge": 8.5, "combined": 8.5, "parent": "b1_a1" },
+    "b1_a3": { "proposal": "grid replay arithmetic v4", "mechanism": "grid-replay-arith", "gate": "pass", "gateDetail": "node --test green", "judge": 8.9, "combined": 8.9, "parent": "b1_a2" }
+  },
+  "winner": "b0_a3",
+  "budget": { "spent": 13, "saved": 0 }
+}

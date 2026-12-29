@@ -1,0 +1,387 @@
+{
+  "stamp": "base3",
+  "meta": {
+    "tasks": [
+      "csv-sum",
+      "deep-get",
+      "slugify",
+      "token-bucket",
+      "month-clamp",
+      "iso-week",
+      "lru-evict",
+      "scan-remove"
+    ],
+    "arms": [
+      "baseline"
+    ],
+    "runs": 3,
+    "concurrency": 1,
+    "stamp": "base3",
+    "model": "opencode/hy4-flash-free"
+  },
+  "rows": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": 1.3826393333333336,
+      "loc": 71.33333333333333,
+      "testFiles": 0,
+      "tokens": 213923.66666666666,
+      "outputTokens": 1580,
+      "cost": 0,
+      "durationMs": 134916.33333333334,
+      "timedOut": 0
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 12.333333333333334,
+      "testFiles": 0,
+      "tokens": 101868.66666666667,
+      "outputTokens": 481,
+      "cost": 0,
+      "durationMs": 27300.666666666668,
+      "timedOut": 0
+    },
+    {
+      "task": "iso-week",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": null,
+      "loc": 32,
+      "testFiles": 0,
+      "tokens": 118127.33333333333,
+      "outputTokens": 1030,
+      "cost": 0,
+      "durationMs": 33385,
+      "timedOut": 0
+    },
+    {
+      "task": "lru-evict",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": null,
+      "loc": 31.666666666666668,
+      "testFiles": 0,
+      "tokens": 111011.33333333333,
+      "outputTokens": 564.3333333333334,
+      "cost": 0,
+      "durationMs": 26186,
+      "timedOut": 0
+    },
+    {
+      "task": "month-clamp",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": null,
+      "loc": 31.333333333333332,
+      "testFiles": 0,
+      "tokens": 128185.66666666667,
+      "outputTokens": 1396,
+      "cost": 0,
+      "durationMs": 42558.333333333336,
+      "timedOut": 0
+    },
+    {
+      "task": "scan-remove",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": null,
+      "loc": 23.333333333333332,
+      "testFiles": 0,
+      "tokens": 113625.66666666667,
+      "outputTokens": 456.6666666666667,
+      "cost": 0,
+      "durationMs": 36518.333333333336,
+      "timedOut": 0
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 12.666666666666666,
+      "testFiles": 0,
+      "tokens": 90592.33333333333,
+      "outputTokens": 498,
+      "cost": 0,
+      "durationMs": 29433.666666666668,
+      "timedOut": 0
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "runs": 3,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 21.666666666666668,
+      "testFiles": 0,
+      "tokens": 119256.33333333333,
+      "outputTokens": 734.3333333333334,
+      "cost": 0,
+      "durationMs": 51062.333333333336,
+      "timedOut": 0
+    }
+  ],
+  "deltas": [],
+  "cells": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 67,
+      "tokens": 459612,
+      "durationMs": 147734,
+      "timedOut": false
+    },
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 71,
+      "tokens": 182159,
+      "durationMs": 54988,
+      "timedOut": false
+    },
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 76,
+      "tokens": 0,
+      "durationMs": 202027,
+      "timedOut": false
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 15,
+      "tokens": 116459,
+      "durationMs": 29627,
+      "timedOut": false
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 11,
+      "tokens": 102106,
+      "durationMs": 29512,
+      "timedOut": false
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 11,
+      "tokens": 87041,
+      "durationMs": 22763,
+      "timedOut": false
+    },
+    {
+      "task": "iso-week",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 31,
+      "tokens": 136510,
+      "durationMs": 36813,
+      "timedOut": false
+    },
+    {
+      "task": "iso-week",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 33,
+      "tokens": 105152,
+      "durationMs": 27062,
+      "timedOut": false
+    },
+    {
+      "task": "iso-week",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 32,
+      "tokens": 112720,
+      "durationMs": 36280,
+      "timedOut": false
+    },
+    {
+      "task": "lru-evict",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 30,
+      "tokens": 129638,
+      "durationMs": 27640,
+      "timedOut": false
+    },
+    {
+      "task": "lru-evict",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 32,
+      "tokens": 115512,
+      "durationMs": 29292,
+      "timedOut": false
+    },
+    {
+      "task": "lru-evict",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 33,
+      "tokens": 87884,
+      "durationMs": 21626,
+      "timedOut": false
+    },
+    {
+      "task": "month-clamp",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 37,
+      "tokens": 133540,
+      "durationMs": 40743,
+      "timedOut": false
+    },
+    {
+      "task": "month-clamp",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 27,
+      "tokens": 99876,
+      "durationMs": 34759,
+      "timedOut": false
+    },
+    {
+      "task": "month-clamp",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 30,
+      "tokens": 151141,
+      "durationMs": 52173,
+      "timedOut": false
+    },
+    {
+      "task": "scan-remove",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 27,
+      "tokens": 90050,
+      "durationMs": 27670,
+      "timedOut": false
+    },
+    {
+      "task": "scan-remove",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 20,
+      "tokens": 146569,
+      "durationMs": 53531,
+      "timedOut": false
+    },
+    {
+      "task": "scan-remove",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 23,
+      "tokens": 104258,
+      "durationMs": 28354,
+      "timedOut": false
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 9,
+      "tokens": 86007,
+      "durationMs": 20629,
+      "timedOut": false
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 20,
+      "tokens": 113635,
+      "durationMs": 47635,
+      "timedOut": false
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 9,
+      "tokens": 72135,
+      "durationMs": 20037,
+      "timedOut": false
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 19,
+      "tokens": 97470,
+      "durationMs": 37871,
+      "timedOut": false
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "run": 2,
+      "passRate": 1,
+      "loc": 19,
+      "tokens": 119079,
+      "durationMs": 47310,
+      "timedOut": false
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "run": 3,
+      "passRate": 1,
+      "loc": 27,
+      "tokens": 141220,
+      "durationMs": 68006,
+      "timedOut": false
+    }
+  ]
+}

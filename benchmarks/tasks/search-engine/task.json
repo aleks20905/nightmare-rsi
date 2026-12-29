@@ -1,0 +1,24 @@
+{
+  "entry": "src/engine.mjs",
+  "testCmd": "node --test tests/search.test.mjs",
+  "probeCmd": "node --test probes/probe.test.js",
+  "source": [
+    "src/*.mjs"
+  ],
+  "objectives": {
+    "speed": "primary",
+    "footguns": "primary",
+    "readability": "secondary"
+  },
+  "judgeBrief": "Use case: the indexing core of a local note-taking and docs tool. Ten thousand Markdown documents are indexed in well under a second; typo-tolerant queries are answered in single-digit milliseconds inside a 150MB memory budget on Node. Judge gate-passing attempts 0-10, in this order of weight. Speed (weight 4): measured perf/run.js numbers — index_ms (<=600ms hard), query_p95_ms (<=8ms hard), rss_mb (<=150MB hard), all 50 planted targets in top 5; after the gates, faster measured indexing and querying earns more. Footguns (weight 4): BM25 property fidelity (TF saturation, standard non-negative IDF ln(1 + (N - df + 0.5) / (df + 0.5)), document-length normalization, title weighted 2x over body); case-insensitive, punctuation-stripped, Unicode NFC/NFD normalization in both directions; fuzzy Levenshtein <=1 and <=2 including transpositions; multi-term relaxed-AND semantics (score docs covering every query term when any exist, else fall back to OR); removeDocument and duplicate-id overwrite keep postings, corpus stats and the fuzzy vocabulary live with no ghost hits; empty query/corpus and single-character tokens safe; no modifications to tests or the perf fixture, no fixture-specific hacks. Readability (weight 2): one clear zero-dependency ESM module, idiomatic minimal structures, no dead code or unasked options. Do not reject a branch for looking more complex: judge only the measured outcome — an algorithm that looks worse-shaped but measures better on the declared objectives wins (Strassen rule).",
+  "perf": {
+    "cmd": "node perf/run.js"
+  },
+  "budget": {
+    "maxAttempts": 6,
+    "maxWaves": 2,
+    "minGain": 0.75,
+    "goodEnoughMargin": 1.0,
+    "killStreak": 2
+  }
+}

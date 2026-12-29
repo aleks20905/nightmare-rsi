@@ -1,0 +1,43 @@
+{
+  "stamp": "smoke1",
+  "meta": {
+    "tasks": [
+      "csv-sum"
+    ],
+    "arms": [
+      "baseline"
+    ],
+    "runs": 1,
+    "concurrency": 1,
+    "stamp": "smoke1",
+    "model": "opencode/glm-5.3-flash-free"
+  },
+  "rows": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "loc": 72,
+      "testFiles": 0,
+      "tokens": 109679,
+      "outputTokens": 727,
+      "cost": 0,
+      "durationMs": 35927,
+      "timedOut": 0
+    }
+  ],
+  "deltas": [],
+  "cells": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 72,
+      "tokens": 109679,
+      "durationMs": 35927,
+      "timedOut": false
+    }
+  ]
+}

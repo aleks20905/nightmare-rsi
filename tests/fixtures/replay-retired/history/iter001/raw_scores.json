@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-retired-a", "judgeBrief": "fixture rubric" },
+  "attempts": {
+    "r0_a0": { "proposal": "fat-handler route for the api", "mechanism": "fat-handler", "gate": "pass", "gateDetail": "green", "judge": 9.0, "combined": 9.0 },
+    "r1_a0": { "proposal": "trap-route candidate", "mechanism": "trap-route", "gate": "pass", "gateDetail": "green", "judge": 8.0, "combined": 8.0 },
+    "r2_a0": { "proposal": "safe-idea candidate", "mechanism": "safe-idea", "gate": "pass", "gateDetail": "green", "judge": 7.0, "combined": 7.0 }
+  },
+  "winner": "r0_a0",
+  "budget": { "spent": 3, "saved": 0 }
+}

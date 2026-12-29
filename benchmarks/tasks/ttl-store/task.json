@@ -1,0 +1,18 @@
+{
+  "entry": "store.js",
+  "testCmd": "node --test tests/task.test.js",
+  "probeCmd": "node --test probes/probe.test.js",
+  "source": [
+    "*.js"
+  ],
+  "objectives": {
+    "correctness": "primary",
+    "footguns": "primary",
+    "compactness": "secondary"
+  },
+  "judgeBrief": "Use case: an in-memory key-value cache with per-key TTLs and bounded capacity, driven by caller-supplied timestamps so behavior is deterministic in tests and services. Correctness covers expiration, recency ordering, eviction, capacity limits, input validation, and snapshot/restore fidelity. Judging uses only the measured gate and probe outcomes, so do not reject a branch for looking more complex if it measures better.",
+  "budget": {
+    "maxAttempts": 8,
+    "maxWaves": 2
+  }
+}

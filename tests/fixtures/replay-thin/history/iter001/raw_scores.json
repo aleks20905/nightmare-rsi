@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A" },
+  "attempts": {
+    "a0": { "proposal": "alpha root", "mechanism": "alpha", "gate": "pass", "gateDetail": "green", "judge": 5.0, "combined": 5.0 },
+    "a1": { "proposal": "beta root", "mechanism": "beta", "gate": "pass", "gateDetail": "green", "judge": 7.0, "combined": 7.0 },
+    "a2": { "proposal": "gamma root", "mechanism": "gamma", "gate": "pass", "gateDetail": "green", "judge": 8.0, "combined": 8.0 }
+  },
+  "winner": "a2",
+  "budget": { "spent": 3, "saved": 0 }
+}

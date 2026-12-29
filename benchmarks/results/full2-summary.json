@@ -1,0 +1,265 @@
+{
+  "stamp": "full2",
+  "meta": {
+    "tasks": [
+      "csv-sum",
+      "deep-get",
+      "slugify",
+      "token-bucket"
+    ],
+    "arms": [
+      "baseline",
+      "dream"
+    ],
+    "runs": 1,
+    "concurrency": 1,
+    "stamp": "full2",
+    "model": "opencode/hy4-flash-free"
+  },
+  "rows": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": 1.211943,
+      "loc": 87,
+      "testFiles": 0,
+      "tokens": 147261,
+      "outputTokens": 1474,
+      "cost": 0,
+      "durationMs": 57531,
+      "timedOut": 0
+    },
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": 1.153694,
+      "loc": 73,
+      "testFiles": 0,
+      "tokens": 2224920,
+      "outputTokens": 13181,
+      "cost": 0,
+      "durationMs": 325529,
+      "timedOut": 0
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 14,
+      "testFiles": 0,
+      "tokens": 148107,
+      "outputTokens": 590,
+      "cost": 0,
+      "durationMs": 31546,
+      "timedOut": 0
+    },
+    {
+      "task": "deep-get",
+      "arm": "dream",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 4,
+      "testFiles": 0,
+      "tokens": 2222455,
+      "outputTokens": 12003,
+      "cost": 0,
+      "durationMs": 268609,
+      "timedOut": 0
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 15,
+      "testFiles": 0,
+      "tokens": 108424,
+      "outputTokens": 831,
+      "cost": 0,
+      "durationMs": 28773,
+      "timedOut": 0
+    },
+    {
+      "task": "slugify",
+      "arm": "dream",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 12,
+      "testFiles": 0,
+      "tokens": 3619616,
+      "outputTokens": 19710,
+      "cost": 0,
+      "durationMs": 458306,
+      "timedOut": 0
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 15,
+      "testFiles": 0,
+      "tokens": 131127,
+      "outputTokens": 697,
+      "cost": 0,
+      "durationMs": 36568,
+      "timedOut": 0
+    },
+    {
+      "task": "token-bucket",
+      "arm": "dream",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": null,
+      "perfMs": null,
+      "loc": 14,
+      "testFiles": 0,
+      "tokens": 4325597,
+      "outputTokens": 11821,
+      "cost": 0,
+      "durationMs": 388541,
+      "timedOut": 0
+    }
+  ],
+  "deltas": [
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "passRatePP": 0,
+      "probePP": 0,
+      "perfPct": -4.806249138779629,
+      "locPct": -16.091954022988507,
+      "tokensPct": 1410.8684580438812,
+      "durationPct": 465.83233387217325
+    },
+    {
+      "task": "deep-get",
+      "arm": "dream",
+      "passRatePP": 0,
+      "probePP": null,
+      "perfPct": null,
+      "locPct": -71.42857142857143,
+      "tokensPct": 1400.5739094033368,
+      "durationPct": 751.4835478349078
+    },
+    {
+      "task": "slugify",
+      "arm": "dream",
+      "passRatePP": 0,
+      "probePP": null,
+      "perfPct": null,
+      "locPct": -20,
+      "tokensPct": 3238.3900243488524,
+      "durationPct": 1492.833559239565
+    },
+    {
+      "task": "token-bucket",
+      "arm": "dream",
+      "passRatePP": 0,
+      "probePP": null,
+      "perfPct": null,
+      "locPct": -6.666666666666667,
+      "tokensPct": 3198.7843846042388,
+      "durationPct": 962.5164077882301
+    }
+  ],
+  "cells": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 87,
+      "tokens": 147261,
+      "durationMs": 57531,
+      "timedOut": false
+    },
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "run": 1,
+      "passRate": 1,
+      "loc": 73,
+      "tokens": 2224920,
+      "durationMs": 325529,
+      "timedOut": false
+    },
+    {
+      "task": "deep-get",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 14,
+      "tokens": 148107,
+      "durationMs": 31546,
+      "timedOut": false
+    },
+    {
+      "task": "deep-get",
+      "arm": "dream",
+      "run": 1,
+      "passRate": 1,
+      "loc": 4,
+      "tokens": 2222455,
+      "durationMs": 268609,
+      "timedOut": false
+    },
+    {
+      "task": "slugify",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 15,
+      "tokens": 108424,
+      "durationMs": 28773,
+      "timedOut": false
+    },
+    {
+      "task": "slugify",
+      "arm": "dream",
+      "run": 1,
+      "passRate": 1,
+      "loc": 12,
+      "tokens": 3619616,
+      "durationMs": 458306,
+      "timedOut": false
+    },
+    {
+      "task": "token-bucket",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 15,
+      "tokens": 131127,
+      "durationMs": 36568,
+      "timedOut": false
+    },
+    {
+      "task": "token-bucket",
+      "arm": "dream",
+      "run": 1,
+      "passRate": 1,
+      "loc": 14,
+      "tokens": 4325597,
+      "durationMs": 388541,
+      "timedOut": false
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "stamp": "smoke1+smoke-dream",
+  "meta": {
+    "tasks": [
+      "csv-sum"
+    ],
+    "arms": [
+      "baseline",
+      "dream"
+    ],
+    "runs": 1,
+    "concurrency": 1,
+    "stamp": "smoke1",
+    "model": "opencode/glm-5.3-flash-free"
+  },
+  "rows": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": 2.65,
+      "loc": 72,
+      "testFiles": 0,
+      "tokens": 109679,
+      "outputTokens": 727,
+      "cost": 0,
+      "durationMs": 35927,
+      "timedOut": 0
+    },
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "runs": 1,
+      "passRate": 1,
+      "probeRate": 1,
+      "perfMs": 5.15,
+      "loc": 18,
+      "testFiles": 0,
+      "tokens": 371664,
+      "outputTokens": 3521,
+      "cost": 0,
+      "durationMs": 107259,
+      "timedOut": 0
+    }
+  ],
+  "deltas": [
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "passRatePP": 0,
+      "probePP": 0,
+      "perfPct": 94.33962264150946,
+      "locPct": -75,
+      "tokensPct": 238.8652340010394,
+      "durationPct": 198.54705374787764
+    }
+  ],
+  "cells": [
+    {
+      "task": "csv-sum",
+      "arm": "baseline",
+      "run": 1,
+      "passRate": 1,
+      "loc": 72,
+      "tokens": 109679,
+      "durationMs": 35927,
+      "timedOut": false
+    },
+    {
+      "task": "csv-sum",
+      "arm": "dream",
+      "run": 1,
+      "passRate": 1,
+      "loc": 18,
+      "tokens": 371664,
+      "durationMs": 107259,
+      "timedOut": false
+    }
+  ]
+}

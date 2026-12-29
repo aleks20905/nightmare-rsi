@@ -1,0 +1,9 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A: correctness, simplicity, speed" },
+  "attempts": {
+    "m0_a0": { "proposal": "flat low attempt", "mechanism": "flat-mixed-low", "gate": "pass", "gateDetail": "node --test green", "judge": 5.0, "combined": 5.0 },
+    "m1_a0": { "proposal": "flat high attempt", "mechanism": "flat-mixed-high", "gate": "pass", "gateDetail": "node --test green", "judge": 7.0, "combined": 7.0 }
+  },
+  "winner": "m1_a0",
+  "budget": { "spent": 2, "saved": 0 }
+}

@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-b", "judgeBrief": "fixture rubric B: robustness, fit, auditability" },
+  "attempts": {
+    "q_a0": { "proposal": "plain sweep a", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 3.0, "combined": 3.0 },
+    "q_b0": { "proposal": "plain sweep b", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 7.0, "combined": 7.0 },
+    "q_c0": { "proposal": "plain sweep c", "mechanism": "plain-sweep", "gate": "pass", "gateDetail": "node --test green", "judge": 2.0, "combined": 2.0 }
+  },
+  "winner": "q_b0",
+  "budget": { "spent": 3, "saved": 0 }
+}

@@ -1,0 +1,96 @@
+=== fix3: dream with early-stop + economy protocol
+run csv-sum dream #1 -> benchmarks/runs/fix3/csv-sum__dream__1
+Exporting session: ses_e147eb435ffe5RmAhNMj5wU7Gd
+  warn: export ses_e147eb435ffe5RmAhNMj5wU7Gd failed: Unterminated string in JSON at position 145586 (line 1347 column 249)
+  done: tests 8/8, loc 64, tokens 0, 625s
+run deep-get dream #1 -> benchmarks/runs/fix3/deep-get__dream__1
+Exporting session: ses_e147522baffelOX1GO2WfidhCG
+  warn: export ses_e147522baffelOX1GO2WfidhCG failed: Unterminated string in JSON at position 145619 (line 1853 column 117)
+  done: tests 7/7, loc 9, tokens 0, 256s
+run slugify dream #1 -> benchmarks/runs/fix3/slugify__dream__1
+Exporting session: ses_e14713411ffen3ncu7gGfnN5ZR
+  warn: export ses_e14713411ffen3ncu7gGfnN5ZR failed: Unterminated string in JSON at position 145467 (line 1818 column 29)
+  done: tests 7/7, loc 9, tokens 0, 158s
+run token-bucket dream #1 -> benchmarks/runs/fix3/token-bucket__dream__1
+Exporting session: ses_e146ec5f4ffeJQYfCTVjkN5LKZ
+  warn: export ses_e146ec5f4ffeJQYfCTVjkN5LKZ failed: Expected property name or '}' in JSON at position 145716 (line 1919 column 5)
+  done: tests 6/6, loc 16, tokens 0, 255s
+
+stamp: fix3 (4 cells)
+=== base3: all 8 tasks, baseline x3 (variance + difficulty screen)
+run csv-sum baseline #1 -> benchmarks/runs/base3/csv-sum__baseline__1
+Exporting session: ses_e146adc41ffe35QlU68f1wZfjH
+  done: tests 8/8, loc 67, tokens 459612, 148s
+run csv-sum baseline #2 -> benchmarks/runs/base3/csv-sum__baseline__2
+Exporting session: ses_e14689530ffeIKasZ0Py74jO9p
+  done: tests 8/8, loc 71, tokens 182159, 55s
+run csv-sum baseline #3 -> benchmarks/runs/base3/csv-sum__baseline__3
+Exporting session: ses_e1467b871ffeisvvcOnTOeuLPJ
+  warn: export ses_e1467b871ffeisvvcOnTOeuLPJ failed: Unterminated string in JSON at position 145516 (line 1705 column 52)
+  done: tests 8/8, loc 76, tokens 0, 202s
+run deep-get baseline #1 -> benchmarks/runs/base3/deep-get__baseline__1
+Exporting session: ses_e14649d87ffeHFxKD4rIasRO1O
+  done: tests 7/7, loc 15, tokens 116459, 30s
+run deep-get baseline #2 -> benchmarks/runs/base3/deep-get__baseline__2
+Exporting session: ses_e146424b1ffe2J9G0cPYVAWPHf
+  done: tests 7/7, loc 11, tokens 102106, 30s
+run deep-get baseline #3 -> benchmarks/runs/base3/deep-get__baseline__3
+Exporting session: ses_e1463abf7ffeoL65oS7i5t1M96
+  done: tests 7/7, loc 11, tokens 87041, 23s
+run slugify baseline #1 -> benchmarks/runs/base3/slugify__baseline__1
+Exporting session: ses_e14634de2ffeo4orJrqW4wq04Y
+  done: tests 7/7, loc 9, tokens 86007, 21s
+run slugify baseline #2 -> benchmarks/runs/base3/slugify__baseline__2
+Exporting session: ses_e1462f831ffeXv1yFicqYW9JPF
+  done: tests 7/7, loc 20, tokens 113635, 48s
+run slugify baseline #3 -> benchmarks/runs/base3/slugify__baseline__3
+Exporting session: ses_e14623904ffekdSbqN3UUldMTd
+  done: tests 7/7, loc 9, tokens 72135, 20s
+run token-bucket baseline #1 -> benchmarks/runs/base3/token-bucket__baseline__1
+Exporting session: ses_e1461e5c4ffek4JcwBrjkBOfRK
+  done: tests 6/6, loc 19, tokens 97470, 38s
+run token-bucket baseline #2 -> benchmarks/runs/base3/token-bucket__baseline__2
+Exporting session: ses_e14614ca9ffedvKtypEhHVfMoh
+  done: tests 6/6, loc 19, tokens 119079, 47s
+run token-bucket baseline #3 -> benchmarks/runs/base3/token-bucket__baseline__3
+Exporting session: ses_e14608ea8ffeZZJxP8OH7OsVS3
+  done: tests 6/6, loc 27, tokens 141220, 68s
+run month-clamp baseline #1 -> benchmarks/runs/base3/month-clamp__baseline__1
+Exporting session: ses_e145f7ffaffeQerQFwBZTlf1Et
+  done: tests 6/6, loc 37, tokens 133540, 41s
+run month-clamp baseline #2 -> benchmarks/runs/base3/month-clamp__baseline__2
+Exporting session: ses_e145edb4cffeLJ5zba80VwyfR4
+  done: tests 6/6, loc 27, tokens 99876, 35s
+run month-clamp baseline #3 -> benchmarks/runs/base3/month-clamp__baseline__3
+Exporting session: ses_e145e4e02ffeeJIntA5PcEw7nV
+  done: tests 6/6, loc 30, tokens 151141, 52s
+run iso-week baseline #1 -> benchmarks/runs/base3/iso-week__baseline__1
+Exporting session: ses_e145d7c67ffezvn6bEBafFrWJc
+  done: tests 5/5, loc 31, tokens 136510, 37s
+run iso-week baseline #2 -> benchmarks/runs/base3/iso-week__baseline__2
+Exporting session: ses_e145ce727ffeoCeCwWmaLI3EWz
+  done: tests 5/5, loc 33, tokens 105152, 27s
+run iso-week baseline #3 -> benchmarks/runs/base3/iso-week__baseline__3
+Exporting session: ses_e145c77c6ffesx8F6kjzRIWpU7
+  done: tests 5/5, loc 32, tokens 112720, 36s
+run lru-evict baseline #1 -> benchmarks/runs/base3/lru-evict__baseline__1
+Exporting session: ses_e145be4a7ffeV2NWD8Vq9rf8Dl
+  done: tests 6/6, loc 30, tokens 129638, 28s
+run lru-evict baseline #2 -> benchmarks/runs/base3/lru-evict__baseline__2
+Exporting session: ses_e145b730efferA1Bk0qkDMuTYg
+  done: tests 6/6, loc 32, tokens 115512, 29s
+run lru-evict baseline #3 -> benchmarks/runs/base3/lru-evict__baseline__3
+Exporting session: ses_e145afae1ffehlm4tUsy5FwE3G
+  done: tests 6/6, loc 33, tokens 87884, 22s
+run scan-remove baseline #1 -> benchmarks/runs/base3/scan-remove__baseline__1
+Exporting session: ses_e145aa0ecffeaIXr6etYKMyr1T
+  done: tests 7/7, loc 27, tokens 90050, 28s
+run scan-remove baseline #2 -> benchmarks/runs/base3/scan-remove__baseline__2
+Exporting session: ses_e145a2f3affeCRXcRa9rutswSF
+  done: tests 7/7, loc 20, tokens 146569, 54s
+run scan-remove baseline #3 -> benchmarks/runs/base3/scan-remove__baseline__3
+Exporting session: ses_e1459588fffeeqEGl4z72g8Lg1
+  done: tests 7/7, loc 23, tokens 104258, 28s
+
+stamp: base3 (24 cells)
+ALL DONE

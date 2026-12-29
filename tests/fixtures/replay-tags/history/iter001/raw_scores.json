@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-tags", "judgeBrief": "fixture rubric: correctness, safety" },
+  "attempts": {
+    "b0_a0": { "proposal": "backtracking matcher with a memo table", "mechanism": "memoized-backtracker", "mechanisms": ["regex-backtrack"], "gate": "pass", "gateDetail": "node --test green", "judge": 9.5, "combined": 9.5 },
+    "b1_a0": { "proposal": "single-pass linear scan parser", "mechanism": "linear-scan-parser", "mechanisms": ["linear-scan"], "gate": "pass", "gateDetail": "node --test green", "judge": 8.0, "combined": 8.0 },
+    "b2_a0": { "proposal": "table-driven state machine", "mechanism": "table-state-machine", "mechanisms": ["state-table"], "gate": "pass", "gateDetail": "node --test green", "judge": 5.0, "combined": 5.0 }
+  },
+  "winner": "b0_a0",
+  "budget": { "spent": 3, "saved": 0 }
+}

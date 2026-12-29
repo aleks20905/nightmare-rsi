@@ -1,0 +1,46 @@
+{
+  "name": "dream-rsi-opencode",
+  "version": "0.1.0",
+  "description": "Dream-RSI as an OpenCode plugin: exploration rounds recorded as trees, history as a replay simulator, a self-rewriting exploration policy.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "dream-rsi",
+    "nightmare-rsi",
+    "skills",
+    "exploration",
+    "agents"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Aleks"
+  },
+  "homepage": "https://github.com/aleks20905/nightmare-rsi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aleks20905/nightmare-rsi.git"
+  },
+  "main": "./.opencode/plugins/dream-rsi.mjs",
+  "exports": {
+    ".": "./.opencode/plugins/dream-rsi.mjs",
+    "./plugin": "./.opencode/plugins/dream-rsi.mjs"
+  },
+  "files": [
+    ".opencode/",
+    "skills/",
+    "docs/",
+    "benchmarks/assets/stats-banner.svg",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bench:selftest": "node benchmarks/selftest.mjs",
+    "bench:run": "node benchmarks/run.mjs",
+    "bench:report": "node benchmarks/aggregate.mjs",
+    "bench:svg": "node benchmarks/render.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

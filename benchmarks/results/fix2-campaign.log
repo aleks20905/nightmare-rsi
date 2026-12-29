@@ -1,0 +1,6 @@
+=== fix2: dream with early-stop + economy protocol
+run csv-sum dream #1 -> benchmarks/runs/fix2/csv-sum__dream__1
+Exporting session: ses_e148a20c2ffez4Ue6E4EHCIs8R
+  warn: export ses_e148a20c2ffez4Ue6E4EHCIs8R failed: Unterminated string in JSON at position 145701 (line 1892 column 1822)
+  done: tests 8/8, loc 56, tokens 0, 413s
+run deep-get dream #1 -> benchmarks/runs/fix2/deep-get__dream__1

@@ -1,0 +1,11 @@
+{
+  "title": "Nightmare RSI — measured, not claimed",
+  "subtitle": "recorded evidence · fix3+base3 campaign (baseline mean of 3 vs dream) · dream-built search-engine reference",
+  "stats": [
+    { "value": "100%", "label": "tests + hidden probes", "src": "every cell, both arms, all recorded campaigns" },
+    { "value": "-23%", "label": "source code", "src": "mean LOC vs baseline, fix3+base3 (4 micro-tasks)" },
+    { "value": "+35%", "label": "runtime perf", "src": "perf-gated task mean, fix3+base3" },
+    { "value": "177ms", "label": "10k-doc search index", "src": "search-engine dream round-2 winner: 591 LOC, zero deps, 132MB RSS" },
+    { "value": "0.3ms", "label": "query p95", "src": "same engine, 100 mixed exact/fuzzy queries, 50/50 planted targets" }
+  ]
+}

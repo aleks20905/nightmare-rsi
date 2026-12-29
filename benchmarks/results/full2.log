@@ -1,0 +1,30 @@
+run csv-sum baseline #1 -> benchmarks/runs/full2/csv-sum__baseline__1
+Exporting session: ses_e19af2639ffeaFH5VNiEs2dzV8
+  done: tests 8/8, loc 87, tokens 147261, 58s
+run deep-get baseline #1 -> benchmarks/runs/full2/deep-get__baseline__1
+Exporting session: ses_e19ae3f1effekZucsx71jg0rAU
+  done: tests 7/7, loc 14, tokens 148107, 32s
+run slugify baseline #1 -> benchmarks/runs/full2/slugify__baseline__1
+Exporting session: ses_e19adbe2cffefwERD83ExaTmV4
+  done: tests 7/7, loc 15, tokens 108424, 29s
+run token-bucket baseline #1 -> benchmarks/runs/full2/token-bucket__baseline__1
+Exporting session: ses_e19ad47ddffelzu41LiXNfl1og
+  done: tests 6/6, loc 15, tokens 131127, 37s
+run csv-sum dream #1 -> benchmarks/runs/full2/csv-sum__dream__1
+Exporting session: ses_e19acb393ffelJqVVSxktXFYK1
+  warn: export ses_e19acb393ffelJqVVSxktXFYK1 failed: Unterminated string in JSON at position 145578 (line 1929 column 736)
+  done: tests 8/8, loc 73, tokens 0, 326s
+run deep-get dream #1 -> benchmarks/runs/full2/deep-get__dream__1
+Exporting session: ses_e19a7b592ffe0a2RKHZOv182bf
+  warn: export ses_e19a7b592ffe0a2RKHZOv182bf failed: Expected property name or '}' in JSON at position 145400 (line 936 column 9)
+  done: tests 7/7, loc 4, tokens 0, 269s
+run slugify dream #1 -> benchmarks/runs/full2/slugify__dream__1
+Exporting session: ses_e19a39615ffeZ4p1A7v6MzY7cH
+  warn: export ses_e19a39615ffeZ4p1A7v6MzY7cH failed: Expected double-quoted property name in JSON at position 145000 (line 1825 column 6)
+  done: tests 7/7, loc 12, tokens 0, 458s
+run token-bucket dream #1 -> benchmarks/runs/full2/token-bucket__dream__1
+Exporting session: ses_e199c9275ffeNvejYL666Tw4eT
+  warn: export ses_e199c9275ffeNvejYL666Tw4eT failed: Unterminated string in JSON at position 145694 (line 1906 column 11467)
+  done: tests 6/6, loc 14, tokens 0, 389s
+
+stamp: full2 (8 cells)

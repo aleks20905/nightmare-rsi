@@ -1,0 +1,10 @@
+{
+  "evaluator": { "hash": "hash-fixture-b", "judgeBrief": "fixture rubric B: robustness, fit, auditability" },
+  "attempts": {
+    "s0_a0": { "proposal": "deep chain root", "mechanism": "deep-chain", "gate": "pass", "gateDetail": "node --test green", "judge": 6.0, "combined": 6.0 },
+    "s1_a0": { "proposal": "side branch", "mechanism": "side-branch", "gate": "pass", "gateDetail": "node --test green", "judge": 5.5, "combined": 5.5 },
+    "s0_a1": { "proposal": "deep chain child", "mechanism": "deep-chain", "gate": "pass", "gateDetail": "node --test green", "judge": 9.0, "combined": 9.0, "parent": "s0_a0" }
+  },
+  "winner": "s0_a1",
+  "budget": { "spent": 3, "saved": 0 }
+}

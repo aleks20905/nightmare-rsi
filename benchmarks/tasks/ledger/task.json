@@ -1,0 +1,18 @@
+{
+  "entry": "ledger.js",
+  "testCmd": "node --test tests/task.test.js",
+  "probeCmd": "node --test probes/probe.test.js",
+  "source": [
+    "*.js"
+  ],
+  "objectives": {
+    "correctness": "primary",
+    "footguns": "primary",
+    "compactness": "secondary"
+  },
+  "judgeBrief": "In-memory integer-cents ledger for a payments backend. Accounts hold balances, transfers and reversals move settled money atomically, and holds reserve available funds until captured or released; all mutation paths accept optional idempotency keys and time is supplied by the caller. Correctness means exact cent arithmetic, atomic errors, and consistent balances and availability. Judge only measured gate+probe outcomes; do not penalize a branch for looking more complex.",
+  "budget": {
+    "maxAttempts": 8,
+    "maxWaves": 2
+  }
+}

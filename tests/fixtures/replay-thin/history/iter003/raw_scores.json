@@ -1,0 +1,8 @@
+{
+  "evaluator": { "hash": "hash-fixture-b", "judgeBrief": "fixture rubric B" },
+  "attempts": {
+    "c0": { "proposal": "lone root", "mechanism": "lone", "gate": "pass", "gateDetail": "green", "judge": 6.0, "combined": 6.0 }
+  },
+  "winner": "c0",
+  "budget": { "spent": 1, "saved": 0 }
+}

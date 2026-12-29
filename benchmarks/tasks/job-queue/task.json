@@ -1,0 +1,21 @@
+{
+  "entry": "queue.js",
+  "testCmd": "node --test tests/task.test.js",
+  "probeCmd": "node --test probes/probe.test.js",
+  "source": [
+    "*.js"
+  ],
+  "objectives": {
+    "correctness": "primary",
+    "footguns": "primary",
+    "compactness": "secondary"
+  },
+  "judgeBrief": "Leased in-memory job queue for a Node worker service. Callers enqueue jobs with scheduling metadata and drive delivery by passing the current time; workers reserve jobs under a time-bounded lease and settle them by acknowledging or failing. Correct ordering, retry and dead-letter transitions, and safe inspection and stats are the contract. Judge only measured gate+probe outcomes; do not penalize a branch for looking more complex.",
+  "perf": {
+    "cmd": "node perf/run.js"
+  },
+  "budget": {
+    "maxAttempts": 8,
+    "maxWaves": 2
+  }
+}

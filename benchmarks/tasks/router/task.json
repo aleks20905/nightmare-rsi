@@ -1,0 +1,21 @@
+{
+  "entry": "router.js",
+  "testCmd": "node --test tests/task.test.js",
+  "probeCmd": "node --test probes/probe.test.js",
+  "source": [
+    "*.js"
+  ],
+  "objectives": {
+    "correctness": "primary",
+    "footguns": "primary",
+    "compactness": "secondary"
+  },
+  "judgeBrief": "Use case: in-process request routing for a Node HTTP service, where routes are registered by method and path pattern and incoming requests are resolved to a handler. A correct router matches static, parameter and wildcard patterns consistently, resolves parameters, reports method mismatches and unknown paths in the standard way, and validates inputs at the boundary. Judging uses only the measured gate and probe outcomes, so do not reject a branch for looking more complex if it measures better.",
+  "perf": {
+    "cmd": "node perf/run.js"
+  },
+  "budget": {
+    "maxAttempts": 8,
+    "maxWaves": 2
+  }
+}

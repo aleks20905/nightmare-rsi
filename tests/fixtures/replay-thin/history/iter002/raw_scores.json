@@ -1,0 +1,9 @@
+{
+  "evaluator": { "hash": "hash-fixture-a", "judgeBrief": "fixture rubric A" },
+  "attempts": {
+    "b0": { "proposal": "delta root", "mechanism": "delta", "gate": "pass", "gateDetail": "green", "judge": 6.0, "combined": 6.0 },
+    "b1": { "proposal": "epsilon root", "mechanism": "epsilon", "gate": "pass", "gateDetail": "green", "judge": 9.0, "combined": 9.0 }
+  },
+  "winner": "b1",
+  "budget": { "spent": 2, "saved": 0 }
+}
