@@ -5,8 +5,9 @@
 Built on the 2026 *Dream-RSI* paper (*Recursive Self-Improvement through
 Evolving Worlds*), Nightmare RSI runs competing architectures in parallel
 git worktrees, scores them against a hard test gate plus a noise-calibrated
-rubric judge, and re-weights its own exploration policy offline with zero
-LLM tokens.
+rubric judge, and replays its recorded trees offline in a deterministic
+script (no branch re-runs, no LLM math) to re-weight its exploration
+policy.
 
 Formally *Nightmare-Augmented Dream-RSI*; the plugin id stays `dream-rsi`
 and the commands stay `/dream*`, so existing configs keep working.
@@ -15,10 +16,27 @@ and the commands stay `/dream*`, so existing configs keep working.
 
 ---
 
+## Built to drill deep, not wide
+
+Nightmare RSI is designed to **dig a 3-meter-deep hole, not a 3-meter-wide one.**
+It is heavy artillery for a single hard, testable module — not a full-project generator.
+
+| Great for (`/dream`) | Terrible for (use normal OpenCode) |
+| :--- | :--- |
+| **Hot-path algorithms** — parsers, search engines, routers, compression | **Whole-app generation** — no real gate, context turns to soup |
+| **High-stakes state machines** — ledgers, job queues, rate limiters, locks | **CRUD, glue code & UI** — one obvious path; 13× tokens is pure waste |
+| **Strict test & perf gates** — benchmarks, fuzzers, memory caps | **Untested or weakly tested code** — beam search just amplifies judge noise |
+| **Async "fire and forget" tickets** — let worktrees run for 10 minutes | **Fast interactive loops** — real-time back-and-forth editing |
+
+---
+
 ## Quickstart
 
-Clone the repo
-And point `opencode.json` at a local checkout:
+```bash
+git clone https://github.com/aleks20905/nightmare-rsi.git
+```
+
+Point `opencode.json` at the local checkout:
 
 ```jsonc
 { "plugins": ["/absolute/path/to/nightmare-rsi/.opencode/plugins"] }
@@ -66,11 +84,6 @@ Mean across 4 tasks (baseline mean of 3 runs vs. 1 Dream-RSI round):
 | **Runtime perf (gated task)** | — | **+35%** |
 | **Tokens / wall time** | 1× | **~13× / ~6×** |
 
-> **When to use it:** Nightmare RSI is heavy artillery, not a CRUD driver.
-> Use it on hot paths, state machines, parsers, and core infra where a 35%
-> speedup or zero subtle edge-case bugs easily pays for ten minutes of
-> parallel worktrees.
-
 ---
 
 ## Why Nightmare RSI?
@@ -105,7 +118,7 @@ Nightmare RSI turns that loop into an auditable coding workflow:
   surfaces them in the round report so you can fix the tests instead of
   shipping a silent hack.
 
-- **Zero-token offline learning (`/dream-policy`).** A deterministic Node
+- **Deterministic offline learning (`/dream-policy`).** A plain Node
   script (`scripts/replay.mjs`) replays recorded trees across `(B, W, K)`
   budgets, isolates pools by the SHA-256 hash of each round's frozen
   `judgeBrief`, and only updates `.dream/policy.md` when a new allocation
